@@ -41,7 +41,6 @@ Ground truth: ...JOIN people_addresses AS T2 ON T1.address_id = T2.address_id...
 
 More complex 3-table joins remain the main failure mode — an area for future improvement (e.g., more join-heavy examples in training data).
 
-See [examples/sample_outputs.md](examples/sample_outputs.md) for more comparisons.
 
 ## Setup
 
