@@ -53,7 +53,7 @@ python3 evaluate.py
 
 ## Model
 
-Fine-tuned adapter available on HuggingFace Hub: []
+Fine-tuned adapter available on HuggingFace Hub: [https://huggingface.co/BY-ALF/llama-3.2-3b-sql-lora]
 
 ## Limitations
 
