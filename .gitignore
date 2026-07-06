@@ -1,0 +1,4 @@
+sql-finetune-env/
+sql-lora-output/
+__pycache__/
+*.pyc
